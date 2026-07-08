@@ -1,0 +1,11 @@
+canonical_identifier: bkk:krp/KR6t0423/bkk/v1/markers/1
+seq: 1
+markers:
+  front: []
+  body:
+  - {type: page-break, offset: 0, content: '', id: KR6t0423_T_001-0815a01}
+  - {type: line-break, offset: 0, content: '', id: T_0815a01}
+  - {type: paragraph-break, offset: 0, content: '', id: KR6t0423_T_001-0816a01.p.1, role: open}
+  - {type: paragraph-break, offset: 0, content: '', id: KR6t0423_T_001-0816a01.p.1_end, role: close}
+  back: []
+hash: sha256:f2636496dfbc3c48a084db0980d5449f8fcc15c375ec7f4ba8f67a61ac4e71a3

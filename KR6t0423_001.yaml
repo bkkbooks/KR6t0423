@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6t0423/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  markers:
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0423_T_001-0815a01.h.1, level: 2}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0423_T_001-0815a01.h.1}
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6t0423_T_001-0815a01.h.1}
+metadata:
+  title: 魚山聲明集
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0423.xml
+hash: sha256:52849ea3641524fad900d122f130490077c7688bcd0cb334891147d1fbb54020

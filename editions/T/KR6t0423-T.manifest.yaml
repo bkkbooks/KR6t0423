@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR6t0423/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0423/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0423_001-T.yaml, hash: 'sha256:52849ea3641524fad900d122f130490077c7688bcd0cb334891147d1fbb54020'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0423_001-T.markers.yaml, hash: 'sha256:09d9d59d068e630a66d91b233aa6787704fba29e390abc5fa898a15ff2dbe7df'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+metadata:
+  title: 魚山聲明集
+  identifiers:
+    krp: KR6t0423
+    canon: T
+    vol: '84'
+    'no': '2712'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0423.xml
+  edition:
+    short: T
+hash: sha256:7b84e444edf2a585c38678ac514984429bf3e290175f8aa0e366c13b0cadaeae
